@@ -1,9 +1,9 @@
 {
   "date": "2026-12-08",
   "weather_code": 3,
-  "temp_max": -0.5,
-  "temp_min": -2.5,
-  "temp_mean": -1.6,
+  "temp_max": -0.4,
+  "temp_min": -2.3,
+  "temp_mean": -1.5,
   "precipitation": 0,
   "sunshine": 0,
   "wind_speed_max": 5.9,

@@ -1,9 +1,9 @@
 {
   "date": "2026-12-09",
   "weather_code": 73,
-  "temp_max": 2.8,
-  "temp_min": -1.1,
-  "temp_mean": 0.8,
+  "temp_max": 2.9,
+  "temp_min": -0.9,
+  "temp_mean": 0.9,
   "precipitation": 7,
   "sunshine": 0,
   "wind_speed_max": 16.6,

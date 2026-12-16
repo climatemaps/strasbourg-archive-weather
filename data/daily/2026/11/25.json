@@ -1,9 +1,9 @@
 {
   "date": "2026-11-25",
   "weather_code": 51,
-  "temp_max": 1,
-  "temp_min": -1.6,
-  "temp_mean": -0.1,
+  "temp_max": 1.1,
+  "temp_min": -1.5,
+  "temp_mean": 0,
   "precipitation": 0.2,
   "sunshine": 4221.59,
   "wind_speed_max": 7.7,

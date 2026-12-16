@@ -1,9 +1,9 @@
 {
   "date": "2026-11-19",
   "weather_code": 61,
-  "temp_max": 12.2,
-  "temp_min": 8,
-  "temp_mean": 9.6,
+  "temp_max": 12.3,
+  "temp_min": 8.1,
+  "temp_mean": 9.7,
   "precipitation": 8.7,
   "sunshine": 16623.35,
   "wind_speed_max": 20.2,
